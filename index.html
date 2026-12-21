@@ -70,8 +70,10 @@
             <article class="project">
                 <img src="images/projects/graphhvac.png" alt="Knowledge graph view of HVAC distributor documents" loading="lazy">
                 <h3>GraphHVAC (RAG Operating Manual)</h3>
-                <div class="meta">Python · FastAPI · Hybrid Retrieval · Source Citations</div>
-                <p>An AI-powered operating manual for an HVAC parts distributor. GraphHVAC brings manufacturer bulletins, regulatory filings, supplier emails, and internal procedures into a searchable knowledge base. It combines keyword and semantic retrieval with an AI assistant that cites the documents behind its answers.</p>
+                <div class="meta">Python · FastAPI · Hybrid Retrieval · Knowledge Graph</div>
+                <p>Can a branch buy a substitute for a backordered part? GraphHVAC combines keyword and semantic search with an optional graph that checks the manufacturer’s release, equipment fit, purchasing approval and dated stock. Each step links to the exact PDF row. Missing or conflicting evidence prompts review.</p>
+                <p>In an offline test of 225 fictional backorders, the graph matched 225 decisions, hybrid search matched 131 and a follow-up exact-ID ranking check matched 219. The test measured evidence selection with fixed decision rules. Live AI accuracy remains untested.</p>
+                <p>In the demo, select <strong>Parts / Graph + hybrid</strong>, choose <strong>Use example</strong> and send the question. Open the first citation to inspect the release.</p>
                 <p class="links"><a href="https://graph-hvac-demo.fly.dev/" target="_blank" rel="noopener noreferrer">Live demo (password required)</a> · <a href="https://github.com/evanlewis04/GraphHVAC" target="_blank" rel="noopener noreferrer">Source code</a></p>
             </article>
 
